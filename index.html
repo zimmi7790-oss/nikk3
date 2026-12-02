@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>김사랑 박와일드욱 청첩장</title>
+<meta name="description" content="김사랑 · 박와일드욱의 결혼식에 초대합니다. 2027년 1월 23일, 대구 라테라스웨딩">
+<meta property="og:title" content="김사랑 ♥ 박와일드욱 청첩장">
+<meta property="og:description" content="2027. 01. 23 · 대구 라테라스웨딩">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Noto+Serif+KR:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<style>
+/* Layout: 모바일은 한 열, 768px 이상(PC)은 커버 좌우 분할·갤러리 4열·영상/지도 2단. 화이트 바탕 + 블랙 글씨, 포인트 색 없음 */
+:root{
+  --bg:#ffffff; --text:#111111; --line:#111111; --gray:#76767a; --gray-light:#eeeeee; --on-dark:#ffffff;
+  --serif-en:'Playfair Display','Cormorant Garamond',Georgia,serif;
+  --script-en:'Cormorant Garamond',Georgia,serif;
+  --serif-ko:'Noto Serif KR','Batang','Nanum Myeongjo',serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:hidden}
+body{background:var(--bg);color:var(--text);font-family:var(--serif-ko);line-height:1.8;font-size:16px;overflow-x:hidden;word-break:keep-all}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--text);outline-offset:3px}
+
+.wrap{max-width:1100px;margin:0 auto;padding-block:64px;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px));text-align:center}
+.eyebrow{font-family:var(--script-en);font-style:italic;font-size:20px;letter-spacing:.15em;color:var(--gray)}
+h2{font-family:var(--serif-en);font-weight:400;font-size:26px;margin:4px 0 28px;letter-spacing:.04em;line-height:1.5;text-wrap:balance}
+.note{font-size:13px;color:var(--gray);margin-top:14px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:1px solid var(--line);background:var(--bg);color:var(--text);font-family:inherit;font-size:15px;margin:4px;cursor:pointer;text-decoration:none;transition:background .2s,color .2s}
+.btn:hover,.btn:active{background:var(--text);color:var(--bg)}
+
+.divider{display:flex;align-items:center;gap:14px;max-width:420px;margin:0 auto;padding-inline:max(24px,env(safe-area-inset-left,0px)) max(24px,env(safe-area-inset-right,0px))}
+.divider i{flex:1;height:1px;background:var(--line)}
+.divider svg{width:34px;height:34px;stroke:var(--text);fill:none;stroke-width:1.2;flex:none}
+
+/* 커버 */
+.cover{position:relative;height:100svh;min-height:600px;max-height:860px;background:#000;overflow:hidden;color:var(--on-dark)}
+.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%;filter:grayscale(1);opacity:.88}
+.cover .txt{position:absolute;left:0;right:0;bottom:56px;text-align:center;padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}
+.save{font-family:var(--script-en);font-style:italic;font-size:22px;letter-spacing:.2em}
+.cover h1{font-family:var(--serif-en);font-weight:400;font-size:27px;line-height:1.3;margin:8px 0 16px;white-space:nowrap}
+.cover p{font-size:15px;letter-spacing:.08em}
+.topshare{position:absolute;top:max(16px,env(safe-area-inset-top,0px));right:max(16px,env(safe-area-inset-right,0px));min-height:48px;padding:0 20px;border:1px solid var(--on-dark);background:rgba(0,0,0,.35);color:var(--on-dark);font-family:inherit;font-size:14px;letter-spacing:.08em;cursor:pointer}
+.topshare:hover{background:var(--on-dark);color:#111}
+
+/* 인사말 */
+.greet p{max-width:520px;margin:0 auto 18px;font-weight:300}
+.names{font-family:var(--serif-en);font-size:22px;margin-top:28px}
+.date{margin-top:20px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:inline-block;padding:10px 28px;letter-spacing:.1em;font-family:var(--script-en);font-size:18px}
+
+/* 갤러리 */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.grid>*{min-width:0}
+.grid .big{grid-column:1/-1}
+.grid img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4}
+.grid .big img{aspect-ratio:4/5}
+.grid>img:last-child{grid-column:1/-1;aspect-ratio:16/10}
+.gs{filter:grayscale(1);transition:filter .4s}
+.gs:hover,.gs:focus-visible{filter:none}
+
+/* 동영상 */
+.vbox{position:relative;max-width:min(420px,100%);margin:0 auto;aspect-ratio:9/16;background:#000;overflow:hidden}
+.vbox video{width:100%;height:100%;object-fit:cover}
+.snd{position:absolute;right:12px;bottom:16px;min-width:48px;height:48px;padding:0 12px;border:1px solid #fff;color:#fff;background:rgba(0,0,0,.5);font-family:inherit;font-size:13px;cursor:pointer}
+.bar{position:absolute;left:0;right:0;bottom:0;height:4px;background:rgba(255,255,255,.3)}
+.bar b{display:block;width:0;height:100%;background:#fff}
+
+/* 오시는 길 */
+.mapcard{max-width:720px;margin:0 auto 24px;border:1px solid var(--line);padding:36px 20px;background:var(--gray-light);background-image:linear-gradient(#e0e0e0 1px,transparent 1px),linear-gradient(90deg,#e0e0e0 1px,transparent 1px);background-size:32px 32px}
+.mapcard .pin{display:inline-block;background:var(--bg);border:1px solid var(--line);padding:8px 18px;font-weight:600}
+.addr b{font-weight:600;font-size:18px}
+.addr .sub{color:var(--gray);font-size:14px}
+.tel{margin-top:10px;font-size:15px}
+
+/* 계좌 */
+.accwrap{display:grid;gap:12px;max-width:520px;margin:0 auto}
+.accbox{border:1px solid var(--line);text-align:left}
+.accbox h3{font-weight:400;font-size:16px;padding:14px 18px}
+.accbox .in{border-top:1px solid var(--gray-light);padding:14px 18px;font-size:14px;color:#444}
+
+/* 공유 */
+.share{border-top:1px solid var(--line)}
+.share .url{display:block;max-width:100%;margin:14px auto 0;padding:10px 14px;border:1px solid var(--gray-light);font-size:13px;color:var(--gray);word-break:break-all;user-select:all}
+.toast{position:fixed;left:50%;bottom:max(24px,env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:var(--text);color:var(--bg);padding:12px 22px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:20}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+footer{text-align:center;padding:40px 24px max(56px,env(safe-area-inset-bottom,0px));color:var(--gray);font-size:13px;font-family:var(--script-en);letter-spacing:.1em;border-top:1px solid var(--line)}
+
+@media (min-width:768px){
+  .wrap{padding-block:96px;padding-left:max(48px,env(safe-area-inset-left,0px));padding-right:max(48px,env(safe-area-inset-right,0px))}
+  h2{font-size:34px}
+  .cover{display:grid;grid-template-columns:1fr 1fr;height:92svh}
+  .cover img{position:static;height:100%;opacity:1}
+  .cover .txt{position:static;display:flex;flex-direction:column;justify-content:center;background:var(--bg);color:var(--text);padding:0 48px}
+  .cover h1{font-size:46px;white-space:normal}
+  .save{color:var(--gray)}
+  .topshare{right:auto;left:calc(50% + 20px);border-color:var(--text);color:var(--text);background:transparent}
+  .topshare:hover{background:var(--text);color:var(--bg)}
+  .grid{grid-template-columns:repeat(4,1fr);gap:8px}
+  .grid .big{grid-column:span 2;grid-row:span 2}
+  .grid .big img{aspect-ratio:auto}
+  .grid>img:last-child{grid-column:1/-1;aspect-ratio:16/7}
+  .vwrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .mapwrap{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:start;text-align:left}
+  .mapwrap .mapcard{margin:0;max-width:none;min-height:320px;display:flex;align-items:center;justify-content:center}
+  .accwrap{grid-template-columns:1fr 1fr;max-width:880px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.mapcard{padding:0;height:300px;background:var(--gray-light)}.mapcard iframe{width:100%;height:100%;border:0;display:block;filter:grayscale(1)}
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <img src="web/03.jpg" alt="턱시도와 웨딩드레스를 입고 손을 잡은 신랑 신부">
+  <button class="topshare" type="button" data-share>공유 ↗</button>
+  <div class="txt">
+    <div class="save">Save the Date</div>
+    <h1>김사랑 &amp; 박와일드욱</h1>
+    <p>2027. 01. 23 · 대구 라테라스웨딩</p>
+  </div>
+</div>
+
+<section class="wrap greet">
+  <div class="eyebrow">Invitation</div>
+  <h2>소중한 분들을 초대합니다</h2>
+  <p>서로의 이름만 불러도 웃음이 나는 두 사람이<br>이제 같은 길을 함께 걸어가려 합니다.</p>
+  <p>귀한 걸음으로 자리를 빛내 주시면<br>더없는 기쁨으로 간직하겠습니다.</p>
+  <div class="names">김사랑 &nbsp;·&nbsp; 박와일드욱</div>
+  <div class="date">2027. 01. 23 &nbsp;SAT</div>
+</section>
+
+<div class="divider"><i></i><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="4"/><path d="M20 16c-2-6-8-6-9-2s4 6 9 6M24 20c6-2 6-8 2-9s-6 4-6 9M20 24c2 6 8 6 9 2s-4-6-9-6M16 20c-6 2-6 8-2 9s6-4 6-9"/></svg><i></i></div>
+
+<section class="wrap">
+  <div class="eyebrow">Gallery</div>
+  <h2>Our Moments</h2>
+  <div class="grid">
+    <div class="big"><img class="gs" src="web/03.jpg" alt="신랑 신부가 손을 잡고 서 있는 사진" tabindex="0"></div>
+    <img class="gs" src="web/01.jpg" alt="턱시도를 입은 신랑" tabindex="0">
+    <img class="gs" src="web/02.jpg" alt="웨딩드레스를 입고 부케를 든 신부" tabindex="0">
+    <img class="gs" src="web/04.jpg" alt="서로 기대어 웃는 신랑 신부" tabindex="0">
+    <img class="gs" src="web/05.jpg" alt="정원에 나란히 선 신랑 신부" tabindex="0">
+    <img class="gs" src="web/07.jpg" alt="반지를 낀 두 사람의 손" tabindex="0">
+  </div>
+</section>
+
+<div class="divider"><i></i><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 20c8-10 20-10 28 0M6 20c8 10 20 10 28 0M20 8v24"/></svg><i></i></div>
+
+<section class="wrap">
+  <div class="vwrap">
+    <div>
+      <div class="eyebrow">Wedding Film</div>
+      <h2>Our Story</h2>
+      <p class="note" style="margin:0 0 24px">화면을 한 번 터치하면 결혼행진곡이 함께 재생됩니다.</p>
+    </div>
+    <div class="vbox">
+      <video id="wv" src="video/wedding.mp4" poster="video/poster.jpg" autoplay muted loop playsinline preload="auto"></video>
+      <button class="snd" id="snd" type="button" aria-label="소리 켜기">소리 켜기</button>
+      <div class="bar"><b id="prog"></b></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"><i></i><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 30c-10-6-12-14-6-17 3-1 5 1 6 3 1-2 3-4 6-3 6 3 4 11-6 17z"/></svg><i></i></div>
+
+<section class="wrap">
+  <div class="eyebrow">Location</div>
+  <h2>오시는 길</h2>
+  <div class="mapwrap">
+    <div class="mapcard"><iframe title="라테라스웨딩 위치 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen src="https://maps.google.com/maps?q=%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC%20%EA%B5%AC%EB%A7%88%EB%A1%9C%20152&hl=ko&z=16&output=embed"></iframe></div>
+    <div class="addr">
+      <b>라테라스웨딩</b><br>
+      2027. 01. 23 · 예식 시간은 추후 안내드립니다<br>
+      <span id="addr">대구광역시 달서구 구마로 152</span><br>
+      <span class="sub">(지번 달서구 본동 824-1)</span>
+      <div style="margin-top:16px">
+        <a class="btn" href="https://map.naver.com/p/search/%EB%8C%80%EA%B5%AC%20%EB%9D%BC%ED%85%8C%EB%9D%BC%EC%8A%A4%EC%9B%A8%EB%94%A9" target="_blank" rel="noopener">네이버지도</a><a class="btn" href="https://map.kakao.com/?q=%EB%8C%80%EA%B5%AC%20%EB%8B%AC%EC%84%9C%EA%B5%AC%20%EA%B5%AC%EB%A7%88%EB%A1%9C%20152" target="_blank" rel="noopener">카카오맵</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC%20%EA%B5%AC%EB%A7%88%EB%A1%9C%20152" target="_blank" rel="noopener">구글지도</a><button class="btn" id="copyaddr" type="button">주소 복사</button>
+      </div>
+      <p class="tel">문의 <a href="tel:0532547770">053-254-7770</a></p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"><i></i><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 28c4-10 10-16 24-18-2 12-8 18-18 20M8 28c6-4 12-8 18-14"/></svg><i></i></div>
+
+<section class="wrap">
+  <div class="eyebrow">Account</div>
+  <h2>마음 전하실 곳</h2>
+  <div class="accwrap">
+    <div class="accbox"><h3>신랑측 계좌</h3><div class="in">계좌 정보는 추후 안내드립니다.</div></div>
+    <div class="accbox"><h3>신부측 계좌</h3><div class="in">계좌 정보는 추후 안내드립니다.</div></div>
+  </div>
+</section>
+
+<section class="wrap share">
+  <div class="eyebrow">Share</div>
+  <h2>청첩장 공유하기</h2>
+  <button class="btn" type="button" data-share>공유하기</button><button class="btn" type="button" id="copylink">링크 복사하기</button>
+  <span class="url" id="shareurl"></span>
+</section>
+
+<footer>KIM SARANG &amp; PARK WILDWOOK · 2027.01.23</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 공유 링크: 비워 두면 현재 페이지 주소를 사용
+  var SHARE_URL = "";
+  var url = SHARE_URL || location.href;
+  var urlEl = document.getElementById('shareurl'); urlEl.textContent = url;
+  var toast = document.getElementById('toast'), tt;
+  function say(m){ toast.textContent=m; toast.classList.add('on'); clearTimeout(tt); tt=setTimeout(function(){toast.classList.remove('on');},1800); }
+  function copy(text, ok){
+    function fallback(){
+      var r=document.createRange(); var el=document.createElement('span'); el.textContent=text; el.style.cssText='position:fixed;left:-9999px';
+      document.body.appendChild(el); r.selectNodeContents(el); var s=getSelection(); s.removeAllRanges(); s.addRange(r);
+      var done=false; try{done=document.execCommand('copy');}catch(e){}
+      s.removeAllRanges(); document.body.removeChild(el);
+      say(done? ok : '길게 눌러 직접 복사해 주세요');
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(text).then(function(){say(ok);},fallback); } else fallback();
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('[data-share]'),function(b){
+    b.addEventListener('click',function(){
+      if(navigator.share){
+        navigator.share({title:'김사랑 ♥ 박와일드욱 청첩장',text:'2027. 01. 23 · 대구 라테라스웨딩',url:url}).catch(function(e){ if(e&&e.name!=='AbortError') copy(url,'링크가 복사되었습니다'); });
+      } else { copy(url,'링크가 복사되었습니다'); }
+    });
+  });
+  document.getElementById('copylink').addEventListener('click',function(){ copy(url,'링크가 복사되었습니다'); });
+  document.getElementById('copyaddr').addEventListener('click',function(){ copy(document.getElementById('addr').textContent,'주소가 복사되었습니다'); });
+
+  // 영상: 음소거 자동재생, 화면에 보일 때만 재생, 첫 터치 시 소리 켜기
+  var v=document.getElementById('wv'), b=document.getElementById('snd'), p=document.getElementById('prog');
+  function label(){ b.textContent = v.muted ? '소리 켜기' : '소리 끄기'; }
+  function tryPlay(){ var r=v.play(); if(r&&r.catch) r.catch(function(){}); }
+  v.muted=true; tryPlay();
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){ es.forEach(function(e){ e.isIntersecting ? tryPlay() : v.pause(); }); },{threshold:.4}).observe(v);
+  }
+  b.addEventListener('click',function(e){ e.stopPropagation(); v.muted=!v.muted; if(!v.muted) tryPlay(); label(); });
+  function first(){ if(v.muted){ v.muted=false; tryPlay(); label(); } }
+  document.addEventListener('pointerdown',first,{once:true});
+  v.addEventListener('timeupdate',function(){ if(v.duration) p.style.width=(v.currentTime/v.duration*100)+'%'; });
+  label();
+})();
+</script>
+</body>
+</html>
